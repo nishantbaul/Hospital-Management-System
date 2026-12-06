@@ -272,7 +272,7 @@ git clone https://github.com/nishantbaul/Hospital-Management-System
 ### Step 2: Navigate to Project
 
 ```bash
-cd Hospital_Management-System-HSM
+cd Hospital_Management-System
 ```
 
 ### Step 3: Build Application
