@@ -121,8 +121,21 @@ Hospital_Management-System-HSM/
 │   ├── service.yaml
 │   └── mysql.yaml
 │
-└── monitoring/
-    └── prometheus.yml
+monitoring/
+│
+├── prometheus.yml
+│
+└── grafana/
+    │
+    ├── provisioning/
+    │   ├── datasources/
+    │   │   └── datasource.yml
+    │   │
+    │   └── dashboards/
+    │       └── dashboard.yml
+    │
+    └── dashboards/
+        └── hospital-dashboard.jsonl
 ```
 
 ##  DevOps Implementation Steps
