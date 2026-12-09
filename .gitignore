@@ -1,9 +1,19 @@
-.git
-.idea
-.vscode
-target
-*.log
-.env
-.terraform
-*.tfstate.*
+# Terraform
+**/.terraform/*
 *.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.json
+crash.log
+crash.*.log
+
+# Terraform lock file
+# Keep .terraform.lock.hcl tracked for reproducible provider versions.
+
+# Environment files
+.env
+
+# Other unnecessary files
+node_modules/
+__pycache__/
+*.log
