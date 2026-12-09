@@ -1,19 +1,19 @@
-apiVersion: app/v1
+apiVersion: apps/v1
 kind: Deployment
-metadata: 
+metadata:
   name: hospital-app
 spec:
   replicas: 2
   selector:
-    matchLabls: 
+    matchLabels:
       app: hospital-app
-  templete:
-    metadata: 
-      labela:
+  template:
+    metadata:
+      labels:
         app: hospital-app
     spec:
-      containers: 
+      containers:
         - name: hospital-app
           image: hospital-management:latest
           ports:
-            -containerPort: 8080
+            - containerPort: 8080
