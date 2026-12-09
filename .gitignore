@@ -1,19 +1,17 @@
 # Terraform
-**/.terraform/*
+**/.terraform/
 *.tfstate
 *.tfstate.*
 *.tfvars
 *.tfvars.json
-crash.log
-crash.*.log
 
-# Terraform lock file
-# Keep .terraform.lock.hcl tracked for reproducible provider versions.
-
-# Environment files
+# Environment
 .env
 
-# Other unnecessary files
+# Node
 node_modules/
+
+# Python
 __pycache__/
-*.log
+venv/
+.venv/
