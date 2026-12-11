@@ -52,8 +52,24 @@ services:
       - "9100:9100"
     restart: unless-stopped
 
-  
+  grafana:
+    image: grafana/grafana:latest
+    container_name: hospital-grafana
+    ports:
+      - "3000:3000"
+    environment:
+      GF_SECURITY_ADMIN_USER: admin
+      GF_SECURITY_ADMIN_PASSWORD: ${GRAFANA_PASSWORD}
+    volumes:
+      - grafana-data:/var/lib/grafana
+      - ./monitoring/grafana/provisioning:/etc/grafana/provisioning:ro
+      - ./monitoring/grafana/dashboard:/var/lib/grafana/dashboard:ro
+    depends_on:
+      - prometheus
+    restart: unless-stopped
+
 
 volumes:
   mysql-data:
   prometheus-data:
+  grafana-data:
